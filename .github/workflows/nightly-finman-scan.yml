@@ -1,0 +1,50 @@
+name: FinMan nightly scan
+
+on:
+  schedule:
+    - cron: "31 2 * * 2-6" # 9:31 PM Toronto in winter; 10:31 PM in summer
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      TZ: America/Toronto
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FinMan dependencies
+        run: |
+          python -m pip install numpy==2.4.6 pandas==3.0.3 scikit-learn==1.9.0 ta==0.11.0 yfinance==1.4.1 matplotlib==3.10.9
+
+      - name: Run FinMan scan
+        run: python generate_daily_blog.py
+
+      - name: Show picks in the run summary
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open("blog/data/today.json"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(f"# FinMan AlphaCore — {data['date']}\n\n")
+              f.write(f"Scanned: {data['actual_scanned']} · Picks: {len(data['daily_picks'])}\n\n")
+              f.write("| Sector | Ticker | Bias | Confidence | 14-day return | Predicted price |\n")
+              f.write("|---|---|---:|---:|---:|---:|\n")
+              for p in data["daily_picks"]:
+                  f.write(f"| {p['sector']} | {p['ticker']} | {p['bias']} | {p['confidence']:.1f}% | {p['expected_14_day_return']:.2f}% | ${p['predicted_14_day_price']} |\n")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finman-scan-results
+          path: |
+            blog/data/today.json
+            blog/latest.md
+            blog/performance.svg
+          retention-days: 30
