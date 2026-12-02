@@ -1,23 +1,40 @@
-# FinMan AlphaCore Daily Picks – 2026-07-03
+# FinMan AlphaCore Daily Picks – 2026-12-02
+
+**Scan status:** Completed with prediction errors
 
 ## Today's Picks
 
 | Sector | Pick | Bias | Confidence | Historical Accuracy | Similar Setups | Avg Similarity | Reliability | Expected 14-Day Return | Predicted 14-Day Price | Top Signal |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---|
-| Technology | WDC | Bullish | 0.0% | 92.0% | 25 | 90.8% | Medium | 33.30% | $705.534202 | trend_following |
-| Healthcare | JNJ | Bullish | 32.7% | 84.0% | 25 | 97.8% | Medium | 3.72% | $247.204558 | trend_following |
-| Financials | EG | Neutral | 53.7% | 80.0% | 25 | 98.0% | Medium | 0.05% | $334.414251 | statistical_signals |
-| Energy | KMI | Bearish | 41.3% | 88.0% | 25 | 94.3% | Medium | -5.57% | $29.614494 | statistical_signals |
-| Consumer | LKQ | Bullish | 44.7% | 64.0% | 25 | 98.0% | Medium | 3.99% | $27.017157 | statistical_signals |
-| Industrials | HON | Bullish | 47.2% | 88.0% | 25 | 95.1% | Medium | 6.73% | $233.875978 | statistical_signals |
+| Technology | AAPL | Neutral | 39.7% | 72.0% | 25 | 97.5% | Medium | 1.15% | $352.267348 | turtle_breakout |
+| Healthcare | BIO | Bearish | 34.1% | 76.0% | 25 | 98.4% | Medium | -8.41% | $353.966268 | turtle_breakout |
+| Financials | BGR | Bullish | 50.5% | 92.0% | 25 | 92.4% | Medium | 11.17% | $18.572160 | volume_accumulation |
+| Energy | BP | Bullish | 37.4% | 100.0% | 25 | 97.0% | Medium | 5.59% | $46.536679 | pattern_recognition |
+| Consumer | CHSCO | Bullish | 59.8% | 72.0% | 25 | 93.4% | Medium | 10.26% | $27.841523 | volume_accumulation |
+| Industrials | ACNT | Bullish | 40.0% | 64.0% | 25 | 97.6% | Medium | 19.64% | $16.223335 | volume_accumulation |
+| Real Estate | AGNCN | Bullish | 72.4% | 72.0% | 25 | 95.9% | Medium | 6.35% | $27.086249 | turtle_breakout |
+| Utilities | ARTNA | Bullish | 49.0% | 72.0% | 25 | 95.8% | Medium | 7.65% | $35.835770 | statistical_signals |
+| Other | ATLCL | Neutral | 71.9% | 88.0% | 25 | 98.6% | Medium | -0.63% | $24.709622 | volatility_regime |
+
+## Scan Summary
+
+| Metric | Value |
+|---|---:|
+| Target Scan Size | 2000 |
+| Actual Scanned | 1529 |
+| Minimum Confidence | 20% |
+| Skipped Low Confidence | 933 |
+| Skipped Invalid Price | 0 |
+| Failed Predictions | 211 |
+| Published Picks | 9 |
 
 ## Rolling 2-Week Performance
 
 | Period | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
-| Last 2 Weeks | +2.23% | +0.42% | +1.82% |
+| Last 2 Weeks | N/A | N/A | N/A |
 
-![Rolling 2-Week Performance](../performance.svg)
+![Rolling 2-Week Performance](/performance.svg)
 
 ## Historical Performance
 
@@ -33,18 +50,6 @@
 | 2026-06-24 | +1.21% | -0.87% | +2.08% |
 | 2026-06-23 | +1.90% | +0.51% | +1.39% |
 | 2026-06-22 | +1.15% | +0.94% | +0.21% |
-
-
-## Skipped Tickers
-
-| Sector | Ticker | Reason |
-|---|---|---|
-| Financials | MMC | inactive_or_no_recent_data |
-| Financials | DFS | inactive_or_no_recent_data |
-| Energy | HES | inactive_or_no_recent_data |
-| Energy | CTRA | inactive_or_no_recent_data |
-| Energy | MRO | inactive_or_no_recent_data |
-| Energy | CIVI | inactive_or_no_recent_data |
 
 
 ## History
