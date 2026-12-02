@@ -2,50 +2,166 @@ name: FinMan nightly scan
 
 on:
   schedule:
-    - cron: "31 2 * * 2-6" # 9:31 PM Toronto in winter; 10:31 PM in summer
+    - cron: "31 2 * * 2-6"
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: finman-nightly-scan
+  cancel-in-progress: false
+
 jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 360
+
     env:
       TZ: America/Toronto
+      PYTHONUNBUFFERED: "1"
+      MPLBACKEND: Agg
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install FinMan dependencies
         run: |
-          python -m pip install numpy==2.4.6 pandas==3.0.3 scikit-learn==1.9.0 ta==0.11.0 yfinance==1.4.1 matplotlib==3.10.9
+          python -m pip install --upgrade pip
+          python -m pip install \
+            numpy==2.4.6 \
+            pandas==3.0.3 \
+            scikit-learn==1.9.0 \
+            ta==0.11.0 \
+            yfinance==1.4.1 \
+            matplotlib==3.10.9
+
+      - name: Check environment
+        run: |
+          date
+          pwd
+          git branch --show-current
+          ls -la
+          head -5 blog/latest.md || true
+
+      - name: Record scan date
+        run: |
+          echo "SCAN_DATE=$(date +%F)" >> "$GITHUB_ENV"
 
       - name: Run FinMan scan
-        run: python generate_daily_blog.py
+        run: |
+          python -u generate_daily_blog.py
 
-      - name: Show picks in the run summary
+      - name: Verify generated report
         run: |
           python - <<'PY'
-          import json, os
-          data = json.load(open("blog/data/today.json"))
-          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
-              f.write(f"# FinMan AlphaCore — {data['date']}\n\n")
-              f.write(f"Scanned: {data['actual_scanned']} · Picks: {len(data['daily_picks'])}\n\n")
-              f.write("| Sector | Ticker | Bias | Confidence | 14-day return | Predicted price |\n")
-              f.write("|---|---|---:|---:|---:|---:|\n")
-              for p in data["daily_picks"]:
-                  f.write(f"| {p['sector']} | {p['ticker']} | {p['bias']} | {p['confidence']:.1f}% | {p['expected_14_day_return']:.2f}% | ${p['predicted_14_day_price']} |\n")
+          import json
+          import os
+          from pathlib import Path
+
+          today = os.environ["SCAN_DATE"]
+
+          json_file = Path("blog/data/today.json")
+          latest_file = Path("blog/latest.md")
+          post_file = Path(f"blog/posts/{today}.md")
+
+          assert json_file.exists(), "Missing today.json"
+          assert latest_file.exists(), "Missing latest.md"
+          assert post_file.exists(), "Missing daily post"
+
+          data = json.loads(
+              json_file.read_text(encoding="utf-8")
+          )
+
+          print("Expected date:", today)
+          print("Report date:", data["date"])
+          print("Scanned:", data["actual_scanned"])
+          print("Picks:", len(data["daily_picks"]))
+
+          assert data["date"] == today, "Outdated JSON report"
+
+          latest = latest_file.read_text(encoding="utf-8")
+
+          assert today in latest.splitlines()[0], \
+              "Outdated Markdown report"
+
+          assert latest == post_file.read_text(encoding="utf-8"), \
+              "Latest report does not match daily post"
+
+          print("Report verification successful")
           PY
 
-      - uses: actions/upload-artifact@v4
+      - name: Commit and push updated results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add blog/
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "FinMan daily analysis $(date +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Show picks in run summary
+        run: |
+          python - <<'PY'
+          import json
+          import os
+
+          with open("blog/data/today.json") as file:
+              data = json.load(file)
+
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+
+              f.write(f"# FinMan AlphaCore — {data['date']}\n\n")
+
+              f.write(
+                  f"Scanned: {data['actual_scanned']} | "
+                  f"Picks: {len(data['daily_picks'])}\n\n"
+              )
+
+              f.write(
+                  "| Sector | Ticker | Bias | Confidence | "
+                  "Historical Accuracy | Similarity | "
+                  "14-day return | Predicted price |\n"
+              )
+
+              f.write(
+                  "|---|---|---|---:|---:|---:|---:|---:|\n"
+              )
+
+              for p in data["daily_picks"]:
+                  f.write(
+                      f"| {p['sector']} "
+                      f"| {p['ticker']} "
+                      f"| {p['bias']} "
+                      f"| {p['confidence']:.1f}% "
+                      f"| {p['similar_success_rate']:.1f}% "
+                      f"| {p['avg_similarity']:.1f}% "
+                      f"| {p['expected_14_day_return']:.2f}% "
+                      f"| ${p['predicted_14_day_price']} |\n"
+                  )
+          PY
+
+      - name: Upload scan results
+        uses: actions/upload-artifact@v4
         with:
           name: finman-scan-results
           path: |
-            blog/data/today.json
+            blog/data/
+            blog/posts/
             blog/latest.md
             blog/performance.svg
           retention-days: 30
