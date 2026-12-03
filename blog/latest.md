@@ -6,15 +6,15 @@
 
 | Sector | Pick | Bias | Confidence | Historical Accuracy | Similar Setups | Avg Similarity | Reliability | Expected 14-Day Return | Predicted 14-Day Price | Top Signal |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---|
-| Technology | AAPL | Neutral | 39.7% | 72.0% | 25 | 97.5% | Medium | 1.15% | $352.267348 | turtle_breakout |
-| Healthcare | BIO | Bearish | 34.1% | 76.0% | 25 | 98.4% | Medium | -8.41% | $353.966268 | turtle_breakout |
-| Financials | BGR | Bullish | 50.5% | 92.0% | 25 | 92.4% | Medium | 11.17% | $18.572160 | volume_accumulation |
-| Energy | BP | Bullish | 37.4% | 100.0% | 25 | 97.0% | Medium | 5.59% | $46.536679 | pattern_recognition |
-| Consumer | CHSCO | Bullish | 59.8% | 72.0% | 25 | 93.4% | Medium | 10.26% | $27.841523 | volume_accumulation |
-| Industrials | ACNT | Bullish | 40.0% | 64.0% | 25 | 97.6% | Medium | 19.64% | $16.223335 | volume_accumulation |
-| Real Estate | AGNCN | Bullish | 72.4% | 72.0% | 25 | 95.9% | Medium | 6.35% | $27.086249 | turtle_breakout |
-| Utilities | ARTNA | Bullish | 49.0% | 72.0% | 25 | 95.8% | Medium | 7.65% | $35.835770 | statistical_signals |
-| Other | ATLCL | Neutral | 71.9% | 88.0% | 25 | 98.6% | Medium | -0.63% | $24.709622 | volatility_regime |
+| Technology | CGNT | Bullish | 21.3% | 72.0% | 25 | 96.7% | Medium | 13.66% | $9.615974 | statistical_signals |
+| Healthcare | BIO | Bearish | 34.0% | 76.0% | 25 | 98.4% | Medium | -8.45% | $353.840940 | turtle_breakout |
+| Financials | BGT | Bullish | 47.7% | 96.0% | 25 | 92.0% | Medium | 11.93% | $11.113818 | relative_strength |
+| Energy | BP | Bullish | 37.3% | 100.0% | 25 | 97.0% | Medium | 5.42% | $46.464603 | pattern_recognition |
+| Consumer | CHSCO | Bullish | 64.8% | 72.0% | 25 | 93.4% | Medium | 9.53% | $27.657130 | volume_accumulation |
+| Industrials | ACNT | Bullish | 39.7% | 64.0% | 25 | 97.6% | Medium | 20.01% | $16.273664 | volume_accumulation |
+| Real Estate | AGNCN | Bullish | 72.2% | 72.0% | 25 | 95.9% | Medium | 6.26% | $27.064124 | turtle_breakout |
+| Utilities | ARTNA | Bullish | 50.5% | 72.0% | 25 | 95.8% | Medium | 8.03% | $35.962207 | statistical_signals |
+| Other | AQNB | Neutral | 77.5% | 84.0% | 25 | 94.8% | Medium | 1.71% | $25.916847 | statistical_signals |
 
 ## Scan Summary
 
@@ -25,7 +25,7 @@
 | Minimum Confidence | 20% |
 | Skipped Low Confidence | 933 |
 | Skipped Invalid Price | 0 |
-| Failed Predictions | 211 |
+| Failed Predictions | 213 |
 | Published Picks | 9 |
 
 ## Rolling 2-Week Performance
