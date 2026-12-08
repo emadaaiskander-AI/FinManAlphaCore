@@ -1,4 +1,4 @@
-# FinMan AlphaCore Daily Picks – 2026-12-05
+# FinMan AlphaCore Daily Picks – 2026-12-08
 
 **Scan status:** Completed with prediction errors
 
@@ -6,15 +6,15 @@
 
 | Sector | Pick | Bias | Confidence | Historical Accuracy | Similar Setups | Avg Similarity | Reliability | Expected 14-Day Return | Predicted 14-Day Price | Top Signal |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---|
-| Technology | CNXN | Bearish | 30.4% | 88.0% | 25 | 96.3% | Medium | -8.12% | $76.178861 | statistical_signals |
-| Healthcare | DHR | Bullish | 28.3% | 96.0% | 25 | 98.6% | Medium | 9.49% | $255.132062 | trend_following |
-| Financials | DRDB | Bullish | 59.4% | 100.0% | 25 | 98.3% | Medium | 3.02% | $11.105445 | turtle_breakout |
-| Energy | CNQ | Bullish | 34.1% | 96.0% | 25 | 93.8% | Medium | 3.72% | $51.600602 | pattern_recognition |
-| Consumer | CHSCL | Bullish | 53.3% | 68.0% | 25 | 89.4% | Medium | 9.50% | $26.311767 | statistical_signals |
-| Industrials | AME | Bullish | 44.2% | 76.0% | 25 | 95.2% | Medium | 7.30% | $259.410882 | statistical_signals |
-| Real Estate | AGNCN | Bullish | 65.1% | 92.0% | 25 | 91.8% | Medium | 2.35% | $25.689624 | statistical_signals |
-| Utilities | ARTNA | Bullish | 52.5% | 72.0% | 25 | 92.4% | Medium | 7.16% | $34.685194 | volume_accumulation |
-| Other | ATLCZ | Bullish | 65.5% | 92.0% | 25 | 91.8% | Medium | 20.73% | $30.291935 | relative_strength |
+| Technology | AAPL | Neutral | 44.4% | 80.0% | 25 | 97.5% | Medium | -0.70% | $350.304723 | turtle_breakout |
+| Healthcare | BIIB | Bullish | 34.9% | 88.0% | 25 | 97.2% | Medium | 19.32% | $300.261278 | trend_following |
+| Financials | DRDB | Bullish | 60.1% | 100.0% | 25 | 97.4% | Medium | 10.92% | $11.967900 | turtle_breakout |
+| Energy | CNX | Bullish | 44.0% | 92.0% | 25 | 96.5% | Medium | 11.05% | $40.168014 | statistical_signals |
+| Consumer | BTI | Bullish | 47.9% | 88.0% | 25 | 98.1% | Medium | 4.09% | $64.650589 | trend_following |
+| Industrials | CLH | Neutral | 53.2% | 68.0% | 25 | 92.6% | Medium | 1.50% | $292.819229 | statistical_signals |
+| Real Estate | AGNCN | Bullish | 63.4% | 92.0% | 25 | 90.6% | Medium | 5.66% | $26.572246 | relative_strength |
+| Utilities | CMS | Bullish | 47.7% | 68.0% | 25 | 93.2% | Medium | 8.32% | $75.182383 | statistical_signals |
+| Other | AQNB | Bullish | 74.5% | 92.0% | 25 | 86.5% | Medium | 5.18% | $26.588692 | relative_strength |
 
 ## Scan Summary
 
@@ -23,16 +23,16 @@
 | Target Scan Size | 2000 |
 | Actual Scanned | 1529 |
 | Minimum Confidence | 20% |
-| Skipped Low Confidence | 919 |
+| Skipped Low Confidence | 923 |
 | Skipped Invalid Price | 0 |
-| Failed Predictions | 211 |
+| Failed Predictions | 214 |
 | Published Picks | 9 |
 
 ## Rolling 2-Week Performance
 
 | Period | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
-| Last 2 Weeks | -0.41% | -1.48% | +1.07% |
+| Last 2 Weeks | -0.11% | -0.76% | +0.65% |
 
 ![Rolling 2-Week Performance](/performance.svg)
 
@@ -40,6 +40,7 @@
 
 | Date | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
+| 2026-12-08 | -0.11% | -0.76% | +0.65% |
 | 2026-12-05 | -0.41% | -1.48% | +1.07% |
 | 2026-12-03 | -0.34% | +0.02% | -0.36% |
 | 2026-07-03 | +2.23% | +0.42% | +1.82% |
@@ -49,7 +50,6 @@
 | 2026-06-29 | +2.08% | -1.29% | +3.37% |
 | 2026-06-26 | +2.06% | -0.65% | +2.71% |
 | 2026-06-25 | +1.37% | -0.85% | +2.22% |
-| 2026-06-24 | +1.21% | -0.87% | +2.08% |
 
 
 ## History
