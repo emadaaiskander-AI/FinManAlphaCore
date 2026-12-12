@@ -1,4 +1,4 @@
-# FinMan AlphaCore Daily Picks – 2026-12-11
+# FinMan AlphaCore Daily Picks – 2026-12-12
 
 **Scan status:** Completed with prediction errors
 
@@ -6,15 +6,12 @@
 
 | Sector | Pick | Bias | Confidence | Historical Accuracy | Similar Setups | Avg Similarity | Reliability | Expected 14-Day Return | Predicted 14-Day Price | Top Signal |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---|
-| Technology | CNK | Bullish | 33.9% | 88.0% | 25 | 95.8% | Medium | 20.56% | $46.887564 | volatility_regime |
-| Healthcare | ABT | Bullish | 37.1% | 84.0% | 25 | 93.8% | Medium | 5.63% | $108.801520 | volume_accumulation |
-| Financials | CUB | Bullish | 65.9% | 88.0% | 25 | 95.8% | Medium | 14.83% | $12.597282 | trend_following |
-| Energy | CNX | Bullish | 38.9% | 88.0% | 25 | 91.4% | Medium | 6.89% | $37.046470 | volume_accumulation |
-| Consumer | COST | Bullish | 47.2% | 92.0% | 25 | 96.1% | Medium | 4.97% | $1125.295951 | trend_following |
-| Industrials | BOC | Bullish | 44.7% | 88.0% | 25 | 94.7% | Medium | 8.03% | $15.005052 | trend_following |
-| Real Estate | AGNCN | Bullish | 68.5% | 80.0% | 25 | 84.3% | Medium | 12.57% | $28.198675 | relative_strength |
-| Utilities | DTE | Bullish | 40.8% | 76.0% | 25 | 93.1% | Medium | 12.16% | $152.442646 | statistical_signals |
-| Other | AQNB | Bullish | 75.4% | 76.0% | 25 | 82.7% | Medium | 7.65% | $27.053066 | relative_strength |
+| Technology | CNK | Bullish | 38.0% | 88.0% | 25 | 95.8% | Medium | 24.49% | $48.413490 | volatility_regime |
+| Healthcare | COR | Bullish | 41.1% | 76.0% | 25 | 96.5% | Medium | 20.20% | $407.592045 | statistical_signals |
+| Financials | AFG | Bullish | 47.9% | 96.0% | 25 | 96.8% | Medium | 16.34% | $183.800168 | trend_following |
+| Energy | CNX | Neutral | 41.6% | 88.0% | 25 | 91.3% | Medium | 1.55% | $35.196504 | volume_accumulation |
+| Consumer | CHSCO | Bullish | 66.4% | 72.0% | 25 | 57.0% | Medium | 24.25% | $29.757522 | mean_reversion |
+| Industrials | ACNT | Bullish | 39.7% | 64.0% | 25 | 86.4% | Medium | 17.28% | $14.565582 | volume_accumulation |
 
 ## Scan Summary
 
@@ -23,16 +20,16 @@
 | Target Scan Size | 2000 |
 | Actual Scanned | 1529 |
 | Minimum Confidence | 20% |
-| Skipped Low Confidence | 929 |
+| Skipped Low Confidence | 722 |
 | Skipped Invalid Price | 0 |
-| Failed Predictions | 215 |
-| Published Picks | 9 |
+| Failed Predictions | 564 |
+| Published Picks | 6 |
 
 ## Rolling 2-Week Performance
 
 | Period | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
-| Last 2 Weeks | -1.47% | -2.03% | +0.56% |
+| Last 2 Weeks | -1.69% | -2.34% | +0.65% |
 
 ![Rolling 2-Week Performance](/performance.svg)
 
@@ -40,6 +37,7 @@
 
 | Date | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
+| 2026-12-12 | -1.69% | -2.34% | +0.65% |
 | 2026-12-11 | -1.47% | -2.03% | +0.56% |
 | 2026-12-10 | -1.06% | -2.64% | +1.58% |
 | 2026-12-09 | +0.04% | -0.72% | +0.76% |
@@ -49,7 +47,6 @@
 | 2026-07-03 | +2.23% | +0.42% | +1.82% |
 | 2026-07-02 | +0.82% | +0.60% | +0.22% |
 | 2026-07-01 | +1.77% | +0.83% | +0.94% |
-| 2026-06-30 | +2.31% | +0.28% | +2.03% |
 
 
 ## History
