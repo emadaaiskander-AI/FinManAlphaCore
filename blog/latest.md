@@ -1,4 +1,4 @@
-# FinMan AlphaCore Daily Picks – 2026-12-24
+# FinMan AlphaCore Daily Picks – 2026-12-25
 
 **Scan status:** Completed with prediction errors
 
@@ -6,15 +6,14 @@
 
 | Sector | Pick | Bias | Confidence | Historical Accuracy | Similar Setups | Avg Similarity | Reliability | Expected 14-Day Return | Predicted 14-Day Price | Top Signal |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---|
-| Technology | AAPL | Bearish | 45.0% | 80.0% | 25 | 98.5% | Medium | -6.34% | $324.854918 | turtle_breakout |
-| Healthcare | AMGN | Bullish | 32.5% | 100.0% | 25 | 98.5% | Medium | 11.16% | $530.792538 | trend_following |
-| Financials | ATLO | Bullish | 39.7% | 96.0% | 25 | 87.0% | Medium | 24.42% | $40.027179 | statistical_signals |
-| Energy | DEC | Bullish | 34.5% | 88.0% | 25 | 94.5% | Medium | 6.01% | $13.293597 | statistical_signals |
-| Consumer | CHSCO | Bullish | 53.6% | 68.0% | 25 | 88.0% | Medium | 18.91% | $28.423307 | volume_accumulation |
-| Industrials | DE | Bullish | 37.1% | 80.0% | 25 | 98.5% | Medium | 13.40% | $754.999500 | trend_following |
-| Real Estate | AGNCN | Bullish | 60.1% | 72.0% | 25 | 93.2% | Medium | 6.17% | $26.541388 | statistical_signals |
-| Utilities | CPK | Bullish | 50.6% | 76.0% | 25 | 97.6% | Medium | 8.11% | $146.773646 | volatility_regime |
-| Other | BPOPM | Bullish | 75.7% | 84.0% | 25 | 98.5% | Medium | 3.78% | $25.884548 | statistical_signals |
+| Technology | CNK | Bullish | 33.8% | 88.0% | 25 | 98.3% | Medium | 3.97% | $40.308822 | statistical_signals |
+| Healthcare | ABBV | Bullish | 44.2% | 92.0% | 25 | 97.7% | Medium | 8.97% | $315.513091 | statistical_signals |
+| Financials | CCNEP | Bullish | 69.5% | 80.0% | 25 | 85.6% | Medium | 5.77% | $24.548825 | volume_accumulation |
+| Energy | DEC | Bearish | 40.9% | 84.0% | 25 | 95.2% | Medium | -7.79% | $11.581713 | volatility_regime |
+| Consumer | CHSCO | Bullish | 52.0% | 80.0% | 25 | 86.9% | Medium | 19.95% | $28.685271 | statistical_signals |
+| Industrials | ABM | Bearish | 46.9% | 80.0% | 25 | 98.7% | Medium | -7.22% | $51.614454 | trend_following |
+| Real Estate | AAT | Bullish | 40.4% | 44.0% | 25 | 94.7% | Medium | 17.47% | $23.190071 | statistical_signals |
+| Other | BPOPM | Bullish | 75.0% | 84.0% | 25 | 95.4% | Medium | 13.12% | $28.192273 | statistical_signals |
 
 ## Scan Summary
 
@@ -23,16 +22,16 @@
 | Target Scan Size | 2000 |
 | Actual Scanned | 1529 |
 | Minimum Confidence | 20% |
-| Skipped Low Confidence | 942 |
+| Skipped Low Confidence | 896 |
 | Skipped Invalid Price | 0 |
-| Failed Predictions | 219 |
-| Published Picks | 9 |
+| Failed Predictions | 320 |
+| Published Picks | 8 |
 
 ## Rolling 2-Week Performance
 
 | Period | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
-| Last 2 Weeks | +0.24% | +2.68% | -2.44% |
+| Last 2 Weeks | +0.98% | +3.46% | -2.48% |
 
 ![Rolling 2-Week Performance](/performance.svg)
 
@@ -40,6 +39,7 @@
 
 | Date | AlphaCore Basket | SPY | Excess Return |
 |---|---:|---:|---:|
+| 2026-12-25 | +0.98% | +3.46% | -2.48% |
 | 2026-12-24 | +0.24% | +2.68% | -2.44% |
 | 2026-12-23 | -0.56% | +2.40% | -2.96% |
 | 2026-12-22 | -0.56% | +2.40% | -2.96% |
@@ -49,7 +49,6 @@
 | 2026-12-16 | -2.34% | -3.76% | +1.42% |
 | 2026-12-15 | -2.47% | -3.76% | +1.29% |
 | 2026-12-12 | -1.69% | -2.34% | +0.65% |
-| 2026-12-11 | -1.47% | -2.03% | +0.56% |
 
 
 ## History
