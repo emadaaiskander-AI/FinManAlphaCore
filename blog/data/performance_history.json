@@ -232,5 +232,11 @@
     "alphacore": 0.43,
     "spy": 2.83,
     "excess": -2.4
+  },
+  {
+    "date": "2026-12-30",
+    "alphacore": 0.54,
+    "spy": 2.38,
+    "excess": -1.84
   }
 ]
